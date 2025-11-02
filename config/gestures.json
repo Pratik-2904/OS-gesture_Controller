@@ -1,0 +1,81 @@
+{
+  "description": "Gesture to OS Action Mapping Configuration",
+  "version": "1.0.0",
+  "gestures": {
+    "open_palm": {
+      "action": "maximize_window",
+      "description": "Open palm maximizes the active window",
+      "confidence_threshold": 0.8,
+      "hold_frames": 5
+    },
+    "fist": {
+      "action": "minimize_window",
+      "description": "Closed fist minimizes the active window",
+      "confidence_threshold": 0.8,
+      "hold_frames": 5
+    },
+    "peace_sign": {
+      "action": "restore_window",
+      "description": "Peace sign (V) restores the window to normal size",
+      "confidence_threshold": 0.8,
+      "hold_frames": 5
+    },
+    "thumbs_up": {
+      "action": "switch_tab_next",
+      "description": "Thumbs up switches to next tab",
+      "confidence_threshold": 0.8,
+      "hold_frames": 5
+    },
+    "thumbs_down": {
+      "action": "switch_tab_prev",
+      "description": "Thumbs down switches to previous tab",
+      "confidence_threshold": 0.8,
+      "hold_frames": 5
+    },
+    "swipe_left": {
+      "action": "switch_desktop_left",
+      "description": "Rock On gesture + swipe left switches to left desktop",
+      "confidence_threshold": 0.65,
+      "min_movement": 0.12,
+      "dynamic": true,
+      "requires_ready_gesture": "rock_on",
+      "ready_gesture_min_confidence": 0.75
+    },
+    "swipe_right": {
+      "action": "switch_desktop_right",
+      "description": "Rock On gesture + swipe right switches to right desktop",
+      "confidence_threshold": 0.65,
+      "min_movement": 0.12,
+      "dynamic": true,
+      "requires_ready_gesture": "rock_on",
+      "ready_gesture_min_confidence": 0.75
+    },
+    "swipe_up": {
+      "action": "mission_control",
+      "description": "Rock On gesture + swipe up shows Mission Control",
+      "confidence_threshold": 0.65,
+      "min_movement": 0.12,
+      "dynamic": true,
+      "requires_ready_gesture": "rock_on",
+      "ready_gesture_min_confidence": 0.75
+    },
+    "swipe_down": {
+      "action": "show_desktop",
+      "description": "Rock On gesture + swipe down shows desktop",
+      "confidence_threshold": 0.65,
+      "min_movement": 0.12,
+      "dynamic": true,
+      "requires_ready_gesture": "rock_on",
+      "ready_gesture_min_confidence": 0.75
+    }
+  },
+  "settings": {
+    "gesture_cooldown_ms": 2000,
+    "detection_fps": 30,
+    "camera_index": 0,
+    "mirror_camera": true,
+    "show_debug_overlay": true,
+    "post_swipe_cooldown_sec": 1.5,
+    "ready_gesture_min_hold_sec": 0.3
+  }
+}
